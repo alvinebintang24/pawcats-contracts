@@ -2,6 +2,8 @@
 
 A two-phase pixel-cat NFT ecosystem on BNB Chain: a sold-out 500-piece Fase 1 collection and a live 5,000-piece Fase 2 collection with random-draw minting, an on-chain marketplace, a cat-hire job board with BNB escrow, and the fixed-supply PAW token.
 
+Demo video: https://youtu.be/lLWVnGiuVik
+
 **Website:** https://pawcats.pages.dev
 
 ## Contracts (BNB Chain / BSC, chainId 56)
